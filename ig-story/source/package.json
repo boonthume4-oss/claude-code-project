@@ -1,0 +1,6 @@
+{
+  "name": "ig-story",
+  "private": true,
+  "scripts": { "build": "node build.js" },
+  "dependencies": { "@fontsource-variable/anuphan": "^6.0.2" }
+}

@@ -1,0 +1,6 @@
+node_modules/
+.env*
+# build scratch
+ig-story/source/p.html
+ig-story/source/s.html
+ig-story/source/sheet.png
